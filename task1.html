@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Ahir | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="progress" id="progress"></div>
+    <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+    <!-- Header and navigation -->
+    <header id="top">
+        <a href="#top" class="profile_name">Prince<span>.</span>Ahir</a>
+
+        <button type="button" class="menu-btn" id="menu_btn" aria-label="Open menu" aria-expanded="false">
+            <i></i><i></i><i></i>
+        </button>
+
+        <nav class="topmenu" id="topmenu">
+            <a href="#about">About Me</a>
+            <a href="#skills-section">Skills</a>
+            <a href="#projects-section">Projects</a>
+            <a href="#recommendations">Recommendations</a>
+        </nav>
+
+        <button type="button" class="theme-btn" id="theme_btn" aria-label="Switch light or dark theme">&#9680;</button>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <div class="hero">
+            <canvas id="particles" aria-hidden="true"></canvas>
+
+            <div class="hero-text">
+                <p class="eyebrow rise">Ahmedabad, Gujarat, India</p>
+                <h1 class="rise">Hi, I'm <span class="gradient-text">Prince Ahir</span></h1>
+                <p class="typing-line rise">I'm a <span id="typing">Software Developer</span><span class="caret"></span></p>
+                <p class="lead rise">Engineering student building practical software with Java, Python and the web.</p>
+                <div class="actions rise">
+                    <a class="btn btn-primary magnetic" href="#projects-section">View My Projects</a>
+                    <a class="btn btn-ghost magnetic" href="#recommendations">Recommend Me</a>
+                </div>
+            </div>
+
+            <div class="hero-photo rise">
+                <div class="ring">
+                    <div class="photo-inner">
+                        <span class="initials">PA</span>
+                        <img src="profile.jpeg" alt="Prince Ahir Profile Photo" class="profile-image" onerror="this.remove()">
+                    </div>
+                </div>
+                <span class="chip chip-1">&lt;/&gt; Web Dev</span>
+                <span class="chip chip-2">&#9749; Java</span>
+                <span class="chip chip-3">&#128013; Python</span>
+            </div>
+        </div>
+
+        <!-- About -->
+        <section id="about">
+            <h2 class="reveal">About Me</h2>
+            <div class="about-grid">
+                <p class="about-text card reveal">
+                    I am an enthusiastic engineering student interested in software development,
+                    programming and emerging technologies. I have knowledge of Java, Python, Data
+                    Structures and Algorithms, Database Management Systems and web development.
+                    I enjoy solving programming problems, developing practical projects and learning
+                    new technologies. My goal is to become a skilled software developer and build
+                    innovative solutions that solve real-world problems.
+                </p>
+                <div class="stats">
+                    <div class="stat card reveal"><strong data-count="5">5</strong><span>Projects</span></div>
+                    <div class="stat card reveal"><strong data-count="10">10</strong><span>Technologies</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills-section">
+            <h2 class="reveal">My Skills</h2>
+            <div class="skills-container">
+                <div class="skill card tilt reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java Logo"><p>Java</p></div>
+                <div class="skill card tilt reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo"><p>Python</p></div>
+                <div class="skill card tilt reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML Logo"><p>HTML</p></div>
+                <div class="skill card tilt reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS Logo"><p>CSS</p></div>
+                <div class="skill card tilt reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript Logo"><p>JavaScript</p></div>
+                <div class="skill card tilt reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL Logo"><p>MySQL</p></div>
+                <div class="skill card tilt reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git Logo"><p>Git</p></div>
+                <div class="skill card tilt reveal"><img class="invert" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub Logo"><p>GitHub</p></div>
+                <div class="skill card tilt reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Logo"><p>React</p></div>
+                <div class="skill card tilt reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux Logo"><p>Linux</p></div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects-section">
+            <h2 class="reveal">My Projects</h2>
+
+            <div class="filters reveal">
+                <button type="button" class="filter active" data-filter="all">All</button>
+                <button type="button" class="filter" data-filter="java">Java</button>
+                <button type="button" class="filter" data-filter="web">Web</button>
+                <button type="button" class="filter" data-filter="ai">AI</button>
+            </div>
+
+            <div class="projects-container">
+                <article class="project-card card tilt reveal" data-tags="java">
+                    <span class="num">01</span>
+                    <h4>Auction Management System</h4>
+                    <p>Developed an Auction Management System using Core Java and Java SE. This project focuses on applying Java programming concepts to develop an application for managing auction-related operations. It demonstrates practical implementation of object-oriented programming and core Java concepts.</p>
+                    <ul><li>Core Java</li><li>Java SE</li><li>OOP</li></ul>
+                </article>
+
+                <article class="project-card card tilt reveal" data-tags="java">
+                    <span class="num">02</span>
+                    <h4>ExpenseSplitter - Smart Expense Management</h4>
+                    <p>Developed a Splitwise-style expense management application using Java, Data Structures and DBMS. It allows users to create groups, record shared expenses, split bills using different methods and manage settlements. A greedy Priority Queue algorithm simplifies debts and reduces the number of settlement transactions.</p>
+                    <ul><li>Java</li><li>DSA</li><li>JDBC</li><li>MySQL</li><li>DBMS</li></ul>
+                </article>
+
+                <article class="project-card card tilt reveal" data-tags="web">
+                    <span class="num">03</span>
+                    <h4>SmartDine - Restaurant Ordering System</h4>
+                    <p>A smart restaurant management platform where customers scan QR codes to view digital menus, place food orders and receive bills. The system helps restaurants manage orders and improve customer experience.</p>
+                    <ul><li>Web Development</li><li>Database</li></ul>
+                </article>
+
+                <article class="project-card card tilt reveal" data-tags="ai">
+                    <span class="num">04</span>
+                    <h4>AgriSmart AI</h4>
+                    <p>An innovative agriculture technology project that aims to help farmers using artificial intelligence, smart agricultural insights and data-driven recommendations.</p>
+                    <ul><li>Python</li><li>AI</li><li>Database</li></ul>
+                </article>
+
+                <article class="project-card card tilt reveal" data-tags="java web ai">
+                    <span class="num">05</span>
+                    <h4>ClubOps AI - Event Management Platform</h4>
+                    <p>A role-based project management platform that helps administrators, organizers and volunteers coordinate projects, manage tasks and track event activities.</p>
+                    <ul><li>Java</li><li>Database</li><li>Web Development</li></ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Recommendations -->
+        <section id="recommendations">
+            <h2 class="reveal">Recommendations</h2>
+
+            <div id="all_recommendations" class="recommendations-container">
+                <div class="recommendation card reveal" data-label="Sample">"Prince is a dedicated and hardworking student with a strong interest in technology."</div>
+                <div class="recommendation card reveal" data-label="Sample">"He has excellent problem-solving abilities and a positive attitude towards learning."</div>
+                <div class="recommendation card reveal" data-label="Sample">"Prince has great potential in software development and continuously works to improve his skills."</div>
+            </div>
+
+            <div class="form card reveal">
+                <h3>Write a Recommendation</h3>
+                <!-- Keep the textarea tags together, otherwise the placeholder will not show -->
+                <textarea id="new_recommendation" maxlength="300" rows="4" placeholder="Write your recommendation here"></textarea>
+                <div class="form-row">
+                    <span id="counter">0 / 300</span>
+                    <button type="button" class="btn btn-primary" onclick="addRecommendation()">Submit Recommendation</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Popup -->
+    <div class="popup" id="popup" role="dialog" aria-modal="true" aria-labelledby="popup_title">
+        <div class="popup-box">
+            <div class="tick">&#10003;</div>
+            <h3 id="popup_title">Thank you for submitting a recommendation!</h3>
+            <button type="button" class="btn btn-primary" id="popup_close">Close</button>
+        </div>
+    </div>
+
+    <!-- Home icon -->
+    <div class="iconbutton" id="home_btn">
+        <a href="#top" title="Go to Home" aria-label="Go to Home">&#8962;</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Prince Ahir. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
